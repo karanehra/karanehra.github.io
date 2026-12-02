@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "build": "next build && rm -rf docs && cp -R out docs && touch docs/.nojekyll && printf 'karanehra.io\\n' > docs/CNAME",
     "start": "next start",
     "lint": "next lint"
   },
